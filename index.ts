@@ -1,5 +1,5 @@
 export * from './localeTools';
-export type { CrowdinLocale } from './generated/constants';
+export { type CrowdinLocale, rtlLocales, crowdinLocales, isCrowdinLocale } from './generated/constants';
 export type {
   PluralForms,
   TokenSimpleNoArgs,
